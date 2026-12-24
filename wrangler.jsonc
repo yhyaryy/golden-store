@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "golden-store-test",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS"
+  }
+}
